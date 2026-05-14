@@ -8,6 +8,14 @@ Upcoming version (not yet released)
 Added
 ^^^^^
 
+- Added ``Mjlab-Backflip-Flat-Unitree-G1``, a flat-terrain Unitree G1
+  humanoid backflip task based on the compact Genesis backflip reward
+  schedule, with episode metrics for fall rate, success rate, stage
+  progress, apex time and position, landing time, maximum root height,
+  pitch speed, and final landing-pose quality. The task now uses a
+  centralized timing config to scale reward and metric phase windows with
+  the episode length, and separates aerial tuck, crouched landing, and
+  final leg-extension pose rewards.
 - Added ``--log-root`` CLI option to ``train``, ``play``, and ``evaluate``
   scripts for choosing where training logs are stored. Defaults to
   ``logs/rsl_rl`` (unchanged behavior). Useful for directing outputs to a
